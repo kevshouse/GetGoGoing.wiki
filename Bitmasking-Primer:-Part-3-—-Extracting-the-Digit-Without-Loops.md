@@ -31,9 +31,9 @@ The old-fashioned way is to write a loop that shifts the bits to the right one b
 | 9            | 100000000        | 8 trailing zeros | 8+1= 9             |
 
 
-Look at the maths! 
+`Look at the maths!`
 
-* Because computer positions always start counting at`0`, the number of trailing zeros is always**exactly one less than our Sudoku digit** .
+* Because computer positions always start counting at`0`, **the number of trailing zeros is always exactly one less than our Sudoku digit** .
 * If we can count the trailing zeros, we can find our Sudoku digit instantly by just adding`1`.
 
 ---
