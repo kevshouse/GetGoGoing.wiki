@@ -103,3 +103,6 @@ By combining Part 1 and Part 2, the solver's workflow for any empty cell becomes
 4. Otherwise, use a quick bit-loop to try the few remaining options
 
 This is how our code avoids scanning thousands of combinations and finishes the puzzle in microseconds!
+
+***
+**Part 3** Shows us how to extract the exact Sudoku digit (1–9) out of a single set bit without using a loop
