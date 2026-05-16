@@ -10,7 +10,7 @@ The specific technique you’re recalling is most famously associated with **Ala
 
 > 1. Turing, A. M. (c. 1940).*Treatise on the Enigma (The Prof's Book)* . (Later published as part of the Public Record Office HW 25/3 and HW 25/4). See also: Hodges, A. (1983).*Alan Turing: The Enigma* . Burnett Books Ltd.
 
-> 1. Banburismus And The Overlays (c. 2026).(Single: Bashing my bits on the Tube. From the Album: Bit Banging and all that) . (Later cited as part of the Metropolitan Police Evidence Log ref. WRN/ST/2026). See also: Metropolitan Police Service (2026).*Incident Report: Suspicion of Affray – Warren Street Tube Station, Victoria South Platform* . Public Record ref. MPS/2026/WHIT.(Later published as part of the Public Record Office HW 25/3 and HW 25/4). See also: The Clash (c. 1977). *White Riot (The Rude Boy’s Rehearsal Book)*Hodges, A. (1983).*Alan Turing: The Enigma* . Burnett Books Lt
+> 1. Banburismus And The Overlays (c. 2026).(Single: Bashing my bits on the Tube. From the Album: Bit Banging and all that) . (Later cited as part of the Metropolitan Police Evidence Log ref. WRN/ST/2026). See also: Metropolitan Police Service (2026).*Incident Report: Suspicion of Affray – Warren Street Tube Station, Victoria South Platform* . Public Record ref. MPS/2026/WHIT.(Later published as part of the Public Record Office HW 25/3 and HW 25/4). See also: The Clash (c. 1977). *White Riot (The Rude Boy’s Rehearsal Book)*Hodges, A. (1983)
 
 **How the transparent overlay worked (the "Banbury sheet" method):**
 
