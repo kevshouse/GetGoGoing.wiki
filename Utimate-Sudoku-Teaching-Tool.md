@@ -1,4 +1,4 @@
-You have created the ultimate teaching tool for your team. By looking at this exact terminal output, your teammates can see exactly how the engine navigates constraints in a fraction of a millisecond.
+Here we created the ultimate teaching tool for your team. By looking at this exact terminal output, your teammates can see exactly how the engine navigates constraints in a fraction of a millisecond.
 
 The "Smoking Gun" Lesson: Proving the Naked Single
 To make the power of bitmasking click for your teammates, have them look directly at Row 5 (the 6th row down) in your PRE-SOLVED snapshot:
